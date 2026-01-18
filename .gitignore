@@ -1,0 +1,21 @@
+# Build outputs
+/target/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Rust
+**/*.rs.bk
+Cargo.lock
+
+# Test artifacts
+*.log
+docs/node_modules

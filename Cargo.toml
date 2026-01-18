@@ -1,0 +1,57 @@
+[package]
+name = "gitx"
+version = "0.0.0"
+edition = "2024"
+authors = ["Muhammad Fiaz <contact@muhammadfiaz.com>"]
+description = "A lightweight, cross-platform CLI application installer that works without admin permissions"
+repository = "https://github.com/muhammad-fiaz/gitx.git"
+license = "GPL-3.0"
+keywords = ["package-manager", "cli", "installer", "cross-platform"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+# CLI parsing
+clap = { version = "4", features = ["derive"] }
+
+# Async runtime
+tokio = { version = "1", features = ["full"] }
+
+# HTTP client with rustls (no OpenSSL dependency)
+reqwest = { version = "0.11", default-features = false, features = ["rustls-tls", "stream"] }
+
+# Serialization/Deserialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+
+# Error handling
+anyhow = "1"
+thiserror = "1"
+
+# Archive extraction (all formats fully supported)
+tar = "0.4"
+flate2 = "1"
+zip = "0.6"
+xz2 = "0.1"
+bzip2 = "0.4"
+
+# Hashing
+sha2 = "0.10"
+hex = "0.4"
+
+# File system utilities
+dirs = "5"
+tempfile = "3"
+
+# Async utilities
+futures-util = "0.3"
+
+# Git operations (native Rust implementation - no system git required)
+git2 = "0.19"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
