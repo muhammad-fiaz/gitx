@@ -12,9 +12,8 @@
 <a href="https://github.com/muhammad-fiaz/gitx/actions/workflows/release.yml"><img src="https://github.com/muhammad-fiaz/gitx/actions/workflows/release.yml/badge.svg" alt="Release"></a>
 <img src="https://img.shields.io/badge/platforms-linux%20%7C%20windows%20%7C%20macos-blue" alt="Supported Platforms">
 <a href="https://github.com/muhammad-fiaz/gitx/releases/latest"><img src="https://img.shields.io/github/v/release/muhammad-fiaz/gitx?label=Latest%20Release&style=flat-square" alt="Latest Release"></a>
-<a href="https://pay.muhammadfiaz.com"><img src="https://img.shields.io/badge/Sponsor-pay.muhammadfiaz.com-ff69b4?style=flat&logo=heart" alt="Sponsor"></a>
-<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/Sponsor-GitHub-pink?style=social&logo=github" alt="GitHub Sponsors"></a>
 <a href="https://hits.sh/muhammad-fiaz/gitx/"><img src="https://hits.sh/muhammad-fiaz/gitx.svg?label=Visitors&extraCount=0&color=green" alt="Repo Visitors"></a>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 <p><em>A lightweight, cross-platform CLI application installer that works without admin permissions.</em></p>
 
@@ -29,7 +28,6 @@
 
 > [!NOTE]
 > This project is still in active development.
-
 
 **If you love `gitx`, make sure to give it a star!**
 
@@ -120,3 +118,7 @@ We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for deta
 ## License
 
 This project is licensed under the [GPL-3.0 License](LICENSE).
+
+## Support
+
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).

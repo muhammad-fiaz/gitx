@@ -3,7 +3,6 @@
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -19,3 +18,5 @@ Cargo.lock
 # Test artifacts
 *.log
 docs/node_modules
+config.bat
+node_modules
